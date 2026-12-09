@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 770 300" font-family="system-ui, sans-serif" font-size="12">
+<rect width="770" height="300" fill="#ffffff"/>
+<text x="60" y="28" font-size="15" font-weight="600" fill="#1f2328">Correct answers by scenario</text>
+<line x1="60" x2="750" y1="250" y2="250" stroke="#d0d7de" stroke-width="1"/>
+<text x="52" y="254" text-anchor="end" fill="#57606a">0%</text>
+<line x1="60" x2="750" y1="200" y2="200" stroke="#d0d7de" stroke-width="1"/>
+<text x="52" y="204" text-anchor="end" fill="#57606a">25%</text>
+<line x1="60" x2="750" y1="150" y2="150" stroke="#d0d7de" stroke-width="1"/>
+<text x="52" y="154" text-anchor="end" fill="#57606a">50%</text>
+<line x1="60" x2="750" y1="100" y2="100" stroke="#d0d7de" stroke-width="1"/>
+<text x="52" y="104" text-anchor="end" fill="#57606a">75%</text>
+<line x1="60" x2="750" y1="50" y2="50" stroke="#d0d7de" stroke-width="1"/>
+<text x="52" y="54" text-anchor="end" fill="#57606a">100%</text>
+<rect x="76.16666666666666" y="103.33333333333334" width="38.333333333333336" height="146.66666666666666" fill="#8c959f" rx="2"/>
+<text x="95.33333333333333" y="98.33333333333334" text-anchor="middle" fill="#1f2328">73%</text>
+<rect x="120.5" y="196.66666666666666" width="38.333333333333336" height="53.33333333333334" fill="#0969da" rx="2"/>
+<text x="139.66666666666666" y="191.66666666666666" text-anchor="middle" fill="#1f2328">27%</text>
+<text x="117.5" y="268" text-anchor="middle" fill="#1f2328" font-weight="600">A</text>
+<text x="117.5" y="284" text-anchor="middle" fill="#57606a">Raw schema</text>
+<rect x="191.16666666666666" y="50" width="38.333333333333336" height="200" fill="#8c959f" rx="2"/>
+<text x="210.33333333333331" y="45" text-anchor="middle" fill="#1f2328">100%</text>
+<rect x="235.5" y="50" width="38.333333333333336" height="200" fill="#0969da" rx="2"/>
+<text x="254.66666666666666" y="45" text-anchor="middle" fill="#1f2328">100%</text>
+<text x="232.5" y="268" text-anchor="middle" fill="#1f2328" font-weight="600">B</text>
+<text x="232.5" y="284" text-anchor="middle" fill="#57606a">Schema + semantic doc</text>
+<rect x="306.1666666666667" y="50" width="38.333333333333336" height="200" fill="#8c959f" rx="2"/>
+<text x="325.33333333333337" y="45" text-anchor="middle" fill="#1f2328">100%</text>
+<rect x="350.5" y="50" width="38.333333333333336" height="200" fill="#0969da" rx="2"/>
+<text x="369.6666666666667" y="45" text-anchor="middle" fill="#1f2328">100%</text>
+<text x="347.5" y="268" text-anchor="middle" fill="#1f2328" font-weight="600">C</text>
+<text x="347.5" y="284" text-anchor="middle" fill="#57606a">Gold layer</text>
+<rect x="421.1666666666667" y="50" width="38.333333333333336" height="200" fill="#8c959f" rx="2"/>
+<text x="440.33333333333337" y="45" text-anchor="middle" fill="#1f2328">100%</text>
+<rect x="465.5" y="112.22222222222223" width="38.333333333333336" height="137.77777777777777" fill="#0969da" rx="2"/>
+<text x="484.6666666666667" y="107.22222222222223" text-anchor="middle" fill="#1f2328">69%</text>
+<text x="462.5" y="268" text-anchor="middle" fill="#1f2328" font-weight="600">D</text>
+<text x="462.5" y="284" text-anchor="middle" fill="#57606a">Stale doc</text>
+<rect x="536.1666666666666" y="50" width="38.333333333333336" height="200" fill="#8c959f" rx="2"/>
+<text x="555.3333333333333" y="45" text-anchor="middle" fill="#1f2328">100%</text>
+<rect x="580.5" y="52.22222222222223" width="38.333333333333336" height="197.77777777777777" fill="#0969da" rx="2"/>
+<text x="599.6666666666666" y="47.22222222222223" text-anchor="middle" fill="#1f2328">99%</text>
+<text x="577.5" y="268" text-anchor="middle" fill="#1f2328" font-weight="600">E</text>
+<text x="577.5" y="284" text-anchor="middle" fill="#57606a">Stale doc + gold</text>
+<rect x="651.1666666666666" y="50" width="38.333333333333336" height="200" fill="#8c959f" rx="2"/>
+<text x="670.3333333333333" y="45" text-anchor="middle" fill="#1f2328">100%</text>
+<rect x="695.5" y="170" width="38.333333333333336" height="80" fill="#0969da" rx="2"/>
+<text x="714.6666666666666" y="165" text-anchor="middle" fill="#1f2328">40%</text>
+<text x="692.5" y="268" text-anchor="middle" fill="#1f2328" font-weight="600">F</text>
+<text x="692.5" y="284" text-anchor="middle" fill="#57606a">Raw schema + exploration</text>
+<rect x="580" y="16" width="10" height="10" fill="#8c959f"/><text x="595" y="25" fill="#57606a">control questions</text>
+<rect x="580" y="32" width="10" height="10" fill="#0969da"/><text x="595" y="41" fill="#57606a">trap questions</text>
+</svg>

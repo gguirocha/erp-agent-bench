@@ -1,0 +1,16 @@
+{
+  "name": "erp-agent-bench",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Benchmark: can an LLM agent answer ERP finance questions correctly? Raw schema vs semantic layer vs gold layer, on a synthetic ERP full of real-world traps.",
+  "type": "module",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "test": "node --test test/bench.test.mjs",
+    "bench": "node bin/bench.mjs"
+  },
+  "dependencies": {
+    "@electric-sql/pglite": "0.6.3"
+  },
+  "license": "MIT"
+}

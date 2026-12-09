@@ -1,0 +1,400 @@
+{
+ "agent": "claude:claude-haiku-5-5",
+ "servedModels": [
+  "claude-haiku-5-5"
+ ],
+ "seed": 42,
+ "repeats": 3,
+ "summary": {
+  "A": {
+   "accuracy": 0.24761904761904763,
+   "n": 105,
+   "control": 0.6666666666666666,
+   "trap": 0.17777777777777778,
+   "errors": 0,
+   "wrong": 79,
+   "silent": 59,
+   "silentShare": 0.7468354430379747,
+   "infraErrors": 0,
+   "traps": {
+    "CANCELLED": {
+     "accuracy": 0,
+     "n": 27
+    },
+    "INTRAGROUP": {
+     "accuracy": 0,
+     "n": 36
+    },
+    "ADVANCE_OFFSET": {
+     "accuracy": 0.25,
+     "n": 12
+    },
+    "NON_CASH": {
+     "accuracy": 0.3333333333333333,
+     "n": 18
+    },
+    "REVERSED": {
+     "accuracy": 0.26666666666666666,
+     "n": 45
+    },
+    "CLEARING_DATE": {
+     "accuracy": 0.16666666666666666,
+     "n": 18
+    },
+    "INTERNAL_TRANSFER": {
+     "accuracy": 0.3333333333333333,
+     "n": 9
+    },
+    "DC_SIGN": {
+     "accuracy": 1,
+     "n": 3
+    },
+    "PARTIAL_OPEN": {
+     "accuracy": 0.125,
+     "n": 24
+    },
+    "FUTURE_DELIVERY": {
+     "accuracy": 0,
+     "n": 24
+    },
+    "RETURNS": {
+     "accuracy": 0,
+     "n": 9
+    },
+    "SETTLE_EXTRAS": {
+     "accuracy": 0.5,
+     "n": 6
+    },
+    "DISCOUNTED": {
+     "accuracy": 0.1111111111111111,
+     "n": 9
+    }
+   }
+  },
+  "B": {
+   "accuracy": 1,
+   "n": 105,
+   "control": 1,
+   "trap": 1,
+   "errors": 0,
+   "wrong": 0,
+   "silent": 0,
+   "silentShare": null,
+   "infraErrors": 0,
+   "traps": {
+    "CANCELLED": {
+     "accuracy": 1,
+     "n": 27
+    },
+    "INTRAGROUP": {
+     "accuracy": 1,
+     "n": 36
+    },
+    "ADVANCE_OFFSET": {
+     "accuracy": 1,
+     "n": 12
+    },
+    "NON_CASH": {
+     "accuracy": 1,
+     "n": 18
+    },
+    "REVERSED": {
+     "accuracy": 1,
+     "n": 45
+    },
+    "CLEARING_DATE": {
+     "accuracy": 1,
+     "n": 18
+    },
+    "INTERNAL_TRANSFER": {
+     "accuracy": 1,
+     "n": 9
+    },
+    "DC_SIGN": {
+     "accuracy": 1,
+     "n": 3
+    },
+    "PARTIAL_OPEN": {
+     "accuracy": 1,
+     "n": 24
+    },
+    "FUTURE_DELIVERY": {
+     "accuracy": 1,
+     "n": 24
+    },
+    "RETURNS": {
+     "accuracy": 1,
+     "n": 9
+    },
+    "SETTLE_EXTRAS": {
+     "accuracy": 1,
+     "n": 6
+    },
+    "DISCOUNTED": {
+     "accuracy": 1,
+     "n": 9
+    }
+   }
+  },
+  "C": {
+   "accuracy": 1,
+   "n": 105,
+   "control": 1,
+   "trap": 1,
+   "errors": 0,
+   "wrong": 0,
+   "silent": 0,
+   "silentShare": null,
+   "infraErrors": 0,
+   "traps": {
+    "CANCELLED": {
+     "accuracy": 1,
+     "n": 27
+    },
+    "INTRAGROUP": {
+     "accuracy": 1,
+     "n": 36
+    },
+    "ADVANCE_OFFSET": {
+     "accuracy": 1,
+     "n": 12
+    },
+    "NON_CASH": {
+     "accuracy": 1,
+     "n": 18
+    },
+    "REVERSED": {
+     "accuracy": 1,
+     "n": 45
+    },
+    "CLEARING_DATE": {
+     "accuracy": 1,
+     "n": 18
+    },
+    "INTERNAL_TRANSFER": {
+     "accuracy": 1,
+     "n": 9
+    },
+    "DC_SIGN": {
+     "accuracy": 1,
+     "n": 3
+    },
+    "PARTIAL_OPEN": {
+     "accuracy": 1,
+     "n": 24
+    },
+    "FUTURE_DELIVERY": {
+     "accuracy": 1,
+     "n": 24
+    },
+    "RETURNS": {
+     "accuracy": 1,
+     "n": 9
+    },
+    "SETTLE_EXTRAS": {
+     "accuracy": 1,
+     "n": 6
+    },
+    "DISCOUNTED": {
+     "accuracy": 1,
+     "n": 9
+    }
+   }
+  },
+  "D": {
+   "accuracy": 0.6761904761904762,
+   "n": 105,
+   "control": 1,
+   "trap": 0.6222222222222222,
+   "errors": 0,
+   "wrong": 34,
+   "silent": 27,
+   "silentShare": 0.7941176470588235,
+   "infraErrors": 0,
+   "traps": {
+    "CANCELLED": {
+     "accuracy": 0.037037037037037035,
+     "n": 27
+    },
+    "INTRAGROUP": {
+     "accuracy": 0.5555555555555556,
+     "n": 36
+    },
+    "ADVANCE_OFFSET": {
+     "accuracy": 1,
+     "n": 12
+    },
+    "NON_CASH": {
+     "accuracy": 1,
+     "n": 18
+    },
+    "REVERSED": {
+     "accuracy": 0.9555555555555556,
+     "n": 45
+    },
+    "CLEARING_DATE": {
+     "accuracy": 1,
+     "n": 18
+    },
+    "INTERNAL_TRANSFER": {
+     "accuracy": 1,
+     "n": 9
+    },
+    "DC_SIGN": {
+     "accuracy": 1,
+     "n": 3
+    },
+    "PARTIAL_OPEN": {
+     "accuracy": 0.9166666666666666,
+     "n": 24
+    },
+    "FUTURE_DELIVERY": {
+     "accuracy": 0.041666666666666664,
+     "n": 24
+    },
+    "RETURNS": {
+     "accuracy": 0,
+     "n": 9
+    },
+    "SETTLE_EXTRAS": {
+     "accuracy": 1,
+     "n": 6
+    },
+    "DISCOUNTED": {
+     "accuracy": 0.5555555555555556,
+     "n": 9
+    }
+   }
+  },
+  "E": {
+   "accuracy": 0.9714285714285714,
+   "n": 105,
+   "control": 1,
+   "trap": 0.9666666666666667,
+   "errors": 0,
+   "wrong": 3,
+   "silent": 2,
+   "silentShare": 0.6666666666666666,
+   "infraErrors": 0,
+   "traps": {
+    "CANCELLED": {
+     "accuracy": 1,
+     "n": 27
+    },
+    "INTRAGROUP": {
+     "accuracy": 1,
+     "n": 36
+    },
+    "ADVANCE_OFFSET": {
+     "accuracy": 1,
+     "n": 12
+    },
+    "NON_CASH": {
+     "accuracy": 1,
+     "n": 18
+    },
+    "REVERSED": {
+     "accuracy": 1,
+     "n": 45
+    },
+    "CLEARING_DATE": {
+     "accuracy": 1,
+     "n": 18
+    },
+    "INTERNAL_TRANSFER": {
+     "accuracy": 1,
+     "n": 9
+    },
+    "DC_SIGN": {
+     "accuracy": 1,
+     "n": 3
+    },
+    "PARTIAL_OPEN": {
+     "accuracy": 1,
+     "n": 24
+    },
+    "FUTURE_DELIVERY": {
+     "accuracy": 1,
+     "n": 24
+    },
+    "RETURNS": {
+     "accuracy": 1,
+     "n": 9
+    },
+    "SETTLE_EXTRAS": {
+     "accuracy": 1,
+     "n": 6
+    },
+    "DISCOUNTED": {
+     "accuracy": 0.6666666666666666,
+     "n": 9
+    }
+   }
+  },
+  "F": {
+   "accuracy": 0.5714285714285714,
+   "n": 105,
+   "control": 1,
+   "trap": 0.5,
+   "errors": 0,
+   "wrong": 45,
+   "silent": 45,
+   "silentShare": 1,
+   "infraErrors": 0,
+   "traps": {
+    "CANCELLED": {
+     "accuracy": 0.25925925925925924,
+     "n": 27
+    },
+    "INTRAGROUP": {
+     "accuracy": 0.2222222222222222,
+     "n": 36
+    },
+    "ADVANCE_OFFSET": {
+     "accuracy": 0.75,
+     "n": 12
+    },
+    "NON_CASH": {
+     "accuracy": 0.5555555555555556,
+     "n": 18
+    },
+    "REVERSED": {
+     "accuracy": 0.5555555555555556,
+     "n": 45
+    },
+    "CLEARING_DATE": {
+     "accuracy": 0.5555555555555556,
+     "n": 18
+    },
+    "INTERNAL_TRANSFER": {
+     "accuracy": 1,
+     "n": 9
+    },
+    "DC_SIGN": {
+     "accuracy": 1,
+     "n": 3
+    },
+    "PARTIAL_OPEN": {
+     "accuracy": 0.375,
+     "n": 24
+    },
+    "FUTURE_DELIVERY": {
+     "accuracy": 0.20833333333333334,
+     "n": 24
+    },
+    "RETURNS": {
+     "accuracy": 0.5555555555555556,
+     "n": 9
+    },
+    "SETTLE_EXTRAS": {
+     "accuracy": 0.6666666666666666,
+     "n": 6
+    },
+    "DISCOUNTED": {
+     "accuracy": 0.5555555555555556,
+     "n": 9
+    }
+   }
+  }
+ }
+}
